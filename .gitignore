@@ -3,6 +3,7 @@ vault.yml
 !templates/**
 .vault_pass.txt
 .vault_pass/
+.github_token
 temp/
 ansible.cfg
 ansible-navigator.*
